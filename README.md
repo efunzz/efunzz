@@ -1,16 +1,21 @@
-## Hi there 👋
+**Hi, I’m Irfan 👋**
 
-<!--
-**efunzz/efunzz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A developer based in Singapore who enjoys building simple and useful products.  
+Still early in my journey learning by building real apps and shipping them.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm working On tito a time tracking app for hourly workers
+Built with React Native, Expo, and TypeScript. Currently preparing it for Play Store release.
+
+---
+**Tech & Tools**
+- React Native, TypeScript , Expo , Tailwind  
+- Figma, Framer, Canva
+---
+**About Me**
+- I'm exploring different areas of tech and improving through projects.  
+- I like clean UI/UX even if I'm still learning the principles.  
+- I adapt to whatever tools the project needs.
+
+
+
