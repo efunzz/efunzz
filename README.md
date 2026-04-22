@@ -5,8 +5,8 @@ Still early in my journey learning by building real apps and shipping them.
 
 ---
 **Tech & Tools**
-- React Native, TypeScript , Expo , Tailwind  
-- Figma, Framer, Canva
+- React Native, React, TypeScript , Expo , Tailwind  
+- Claude, Figma, Framer, Canva 
 ---
 **About Me**
 - I'm exploring different areas of tech and improving through projects.  
